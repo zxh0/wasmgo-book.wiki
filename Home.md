@@ -1,4 +1,4 @@
 Welcome to the wasmgo-book wiki!
 
-![wxgroup](wxgroup.jpeg)
+![wxgroup](wxgroup20201105.jpeg)
 
