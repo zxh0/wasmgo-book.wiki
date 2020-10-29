@@ -1,4 +1,4 @@
-Welcome to the wasmgo-book wiki!
+欢迎加入《WebAssembly原理与核心技术》读者交流群：
 
 ![wxgroup](wxgroup20201105.jpeg)
 
