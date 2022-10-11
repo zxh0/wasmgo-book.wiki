@@ -1,4 +1,4 @@
 欢迎加入《WebAssembly原理与核心技术》读者交流群：
 
-<img src="wxgroup_2022_02_19.jpeg" alt="wxgroup" style="zoom: 25%;" />
+<img src="wxgroup_2022_10_18.jpeg" alt="wxgroup" style="zoom: 25%;" />
 
